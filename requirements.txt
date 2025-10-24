@@ -1,0 +1,13 @@
+numpy
+matplotlib
+scikit-learn
+flask
+Flask-Login
+Flask-SocketIO
+Flask-WTF
+email-validator
+pandas
+xgboost
+gunicorn
+eventlet
+requests
